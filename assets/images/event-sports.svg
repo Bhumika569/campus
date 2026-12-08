@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#g4)"/>
+  <circle cx="320" cy="190" r="130" fill="#FFFFFF" opacity="0.1"/>
+  <circle cx="320" cy="190" r="90" fill="#FFFFFF" opacity="0.14"/>
+  <!-- Trophy / Sports Emblem -->
+  <path d="M250 115 H390 V175 C390 218 358 245 320 245 C282 245 250 218 250 175 Z" fill="#FFFFFF"/>
+  <path d="M250 132 H212 C212 172 228 192 252 192" stroke="#BFDBFE" stroke-width="12" stroke-linecap="round"/>
+  <path d="M390 132 H428 C428 172 412 192 388 192" stroke="#E9D5FF" stroke-width="12" stroke-linecap="round"/>
+  <rect x="304" y="242" width="32" height="38" fill="#E0E7FF"/>
+  <rect x="268" y="278" width="104" height="22" rx="11" fill="#FFFFFF"/>
+  <polygon points="320,142 329,161 350,164 335,178 338,199 320,189 302,199 305,178 290,164 311,161" fill="#4F46E5"/>
+</svg>

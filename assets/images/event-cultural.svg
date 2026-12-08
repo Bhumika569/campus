@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#g2)"/>
+  <path d="M0 300 Q160 220 320 290 T640 260 V380 H0 Z" fill="#FFFFFF" opacity="0.14"/>
+  <path d="M0 330 Q190 270 380 320 T640 300 V380 H0 Z" fill="#FFFFFF" opacity="0.22"/>
+  <polygon points="150,0 260,380 40,380" fill="#93C5FD" opacity="0.14"/>
+  <polygon points="490,0 600,380 380,380" fill="#E9D5FF" opacity="0.14"/>
+  <circle cx="320" cy="155" r="78" fill="#FFFFFF" opacity="0.18"/>
+  <path d="M292 190 V120 L356 105 V175" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="276" cy="195" r="18" fill="#FFFFFF"/>
+  <circle cx="340" cy="180" r="18" fill="#C4B5FD"/>
+  <circle cx="160" cy="105" r="10" fill="#FDE68A" opacity="0.8"/>
+  <circle cx="485" cy="95" r="12" fill="#BAE6FD" opacity="0.8"/>
+</svg>
