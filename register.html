@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration | CampusConnect</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="register">
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="CampusConnect Home">
+        <span class="brand-icon">CC</span>
+        <span>Campus<span class="brand-accent">Connect</span></span>
+      </a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">☰</button>
+      <nav id="navMenu" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="workshops.html" class="nav-link">Workshops</a></li>
+          <li><a href="clubs.html" class="nav-link">Clubs</a></li>
+          <li><a href="announcements.html" class="nav-link">Announcements</a></li>
+        </ul>
+        <div id="navActions" class="nav-actions"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-wrapper">
+    <section class="auth-card wide" aria-labelledby="registerTitle">
+      <div class="auth-header">
+        <span class="section-tag">Join CampusConnect</span>
+        <h1 id="registerTitle">Create Student Account</h1>
+        <p>Register once to join clubs, enroll in workshops, and track campus events.</p>
+      </div>
+
+      <form id="registerForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="regName" class="form-label">Full Name</label>
+            <input type="text" id="regName" class="form-control" placeholder="e.g. Maya Verma" required />
+          </div>
+          <div class="form-group">
+            <label for="regStudentId" class="form-label">Student ID</label>
+            <input type="text" id="regStudentId" class="form-control" placeholder="CC-2026-205" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail" class="form-label">College Email</label>
+          <input type="email" id="regEmail" class="form-control" placeholder="maya@campus.edu" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="regDepartment" class="form-label">Department</label>
+            <select id="regDepartment" class="form-control" required>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Information Technology">Information Technology</option>
+              <option value="Electronics &amp; Robotics">Electronics &amp; Robotics</option>
+              <option value="Design &amp; Media">Design &amp; Media</option>
+              <option value="Business &amp; Management">Business &amp; Management</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="regYear" class="form-label">Year of Study</label>
+            <select id="regYear" class="form-control" required>
+              <option value="1st Year">1st Year</option>
+              <option value="2nd Year">2nd Year</option>
+              <option value="3rd Year">3rd Year</option>
+              <option value="4th Year">4th Year</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="regPassword" class="form-label">Password</label>
+            <input type="password" id="regPassword" class="form-control" placeholder="Min. 6 characters" required />
+          </div>
+          <div class="form-group">
+            <label for="regConfirm" class="form-label">Confirm Password</label>
+            <input type="password" id="regConfirm" class="form-control" placeholder="Repeat password" required />
+          </div>
+        </div>
+
+        <p id="registerError" class="form-error" role="alert"></p>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:0.5rem;">Create Student Account</button>
+      </form>
+
+      <p style="text-align:center;margin-top:1.25rem;font-size:0.94rem;color:var(--text-muted);">
+        Already registered? <a href="login.html" style="color:var(--blue-600);font-weight:700;">Sign in here</a>
+      </p>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

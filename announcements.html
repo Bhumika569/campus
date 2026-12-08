@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Announcements | CampusConnect</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="announcements">
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="CampusConnect Home">
+        <span class="brand-icon">CC</span>
+        <span>Campus<span class="brand-accent">Connect</span></span>
+      </a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">☰</button>
+      <nav id="navMenu" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="workshops.html" class="nav-link">Workshops</a></li>
+          <li><a href="clubs.html" class="nav-link">Clubs</a></li>
+          <li><a href="announcements.html" class="nav-link active">Announcements</a></li>
+        </ul>
+        <div id="navActions" class="nav-actions"></div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Campus Announcements &amp; Notices</h1>
+      <p>Official updates on deadlines, academic schedules, library hours, and student life.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <label for="announcementSearch" class="form-label" style="position:absolute;left:-9999px;">Search announcements</label>
+          <input type="search" id="announcementSearch" placeholder="Search notices by keyword or office..." />
+        </div>
+        <div id="announcementCategoryChips" class="category-chips" role="group" aria-label="Announcement categories">
+          <button type="button" class="chip active" data-category="All">All</button>
+          <button type="button" class="chip" data-category="Deadlines">Deadlines</button>
+          <button type="button" class="chip" data-category="Academic">Academic</button>
+          <button type="button" class="chip" data-category="Events">Events</button>
+          <button type="button" class="chip" data-category="Campus Life">Campus Life</button>
+        </div>
+      </div>
+
+      <div id="announcementsList" class="announcement-list"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 CampusConnect College Portal</span>
+        <span><a href="index.html">Back to Home →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

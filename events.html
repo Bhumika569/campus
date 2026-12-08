@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Events | CampusConnect</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="events">
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="CampusConnect Home">
+        <span class="brand-icon">CC</span>
+        <span>Campus<span class="brand-accent">Connect</span></span>
+      </a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">☰</button>
+      <nav id="navMenu" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="events.html" class="nav-link active">Events</a></li>
+          <li><a href="workshops.html" class="nav-link">Workshops</a></li>
+          <li><a href="clubs.html" class="nav-link">Clubs</a></li>
+          <li><a href="announcements.html" class="nav-link">Announcements</a></li>
+        </ul>
+        <div id="navActions" class="nav-actions"></div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Campus Events &amp; Festivals</h1>
+      <p>Browse upcoming hackathons, cultural showcases, athletic cups, and career expos. Register in one click to save events to your Student Dashboard.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- Search and Category Filter Controls -->
+      <div class="filter-bar" aria-label="Filter campus events">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <label for="eventSearch" class="form-label" style="position:absolute;left:-9999px;">Search events</label>
+          <input type="search" id="eventSearch" placeholder="Search events by title, venue, or keyword..." />
+        </div>
+        <div id="eventCategoryChips" class="category-chips" role="group" aria-label="Event categories">
+          <button type="button" class="chip active" data-category="All">All</button>
+          <button type="button" class="chip" data-category="Technical">Technical</button>
+          <button type="button" class="chip" data-category="Cultural">Cultural</button>
+          <button type="button" class="chip" data-category="Sports">Sports</button>
+          <button type="button" class="chip" data-category="Career">Career</button>
+        </div>
+      </div>
+
+      <p id="eventsCount" style="color:var(--text-muted);font-weight:600;margin-bottom:1.25rem;"></p>
+
+      <div id="eventsGrid" class="card-grid"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 CampusConnect College Portal</span>
+        <span><a href="dashboard.html">View My Registered Events →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
